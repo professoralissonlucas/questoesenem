@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Questões ENEM</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <!-- Tela inicial: mostra as áreas do ENEM e o objetivo do site -->
+      <section id="home-screen" class="screen active">
+        <div class="container home-container">
+          <div class="hero-layout">
+            <div class="hero-copy">
+              <div class="hero-top">
+                <p class="eyebrow">ENEM • revisão</p>
+                <span class="badge-live">🔥 Estudo ativo</span>
+              </div>
+
+              <h1>Aprenda. Pratique. Evolua.</h1>
+              <p class="intro">
+                Escolha uma área do ENEM, revise a teoria essencial e resolva
+                5 questões com explicações imediatas.
+              </p>
+
+              <div class="feature-grid">
+                <div class="feature-card">
+                  <span class="feature-icon">🧠</span>
+                  <strong>5 questões</strong>
+                  <small>por matéria</small>
+                </div>
+                <div class="feature-card">
+                  <span class="feature-icon">💡</span>
+                  <strong>Explicações</strong>
+                  <small>imediatas</small>
+                </div>
+                <div class="feature-card">
+                  <span class="feature-icon">🎯</span>
+                  <strong>ENEM</strong>
+                  <small>revisão prática</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-visual" role="img" aria-label="Estudante revisando para o ENEM">
+              <span class="floating-note note-one">Revise</span>
+              <span class="floating-note note-two">Pratique</span>
+            </div>
+          </div>
+
+          <!-- Botões das áreas do ENEM -->
+          <h2 class="section-title">Escolha sua área</h2>
+          <div class="subjects" aria-label="Áreas do ENEM">
+            <button class="subject-btn active" data-subject="Linguagens e Códigos">
+              <span class="subject-icon">📚</span>
+              <span>Linguagens e Códigos</span>
+            </button>
+            <button class="subject-btn" data-subject="Matemática">
+              <span class="subject-icon">📐</span>
+              <span>Matemática</span>
+            </button>
+            <button class="subject-btn" data-subject="Ciências Humanas">
+              <span class="subject-icon">🏛️</span>
+              <span>Ciências Humanas</span>
+            </button>
+            <button class="subject-btn" data-subject="Ciências da Natureza">
+              <span class="subject-icon">🔬</span>
+              <span>Ciências da Natureza</span>
+            </button>
+            <button class="subject-btn" data-subject="Redação">
+              <span class="subject-icon">✍️</span>
+              <span>Redação</span>
+            </button>
+          </div>
+
+          <section id="theory-panel" class="theory-panel" aria-live="polite">
+            <div class="theory-heading">
+              <span class="theory-icon">📖</span>
+              <div>
+                <p class="theory-label">Revisão rápida</p>
+                <h2 id="theory-title">Teoria de Linguagens e Códigos</h2>
+              </div>
+            </div>
+            <div id="theory-content" class="theory-content"></div>
+          </section>
+
+          <button id="start-quiz" class="primary-btn" type="button">
+            Começar quiz
+          </button>
+        </div>
+      </section>
+
+      <!-- Tela do quiz: exibe uma questão por vez e explica a resposta após o clique -->
+      <section id="quiz-screen" class="screen hidden">
+        <div class="container quiz-container">
+          <div class="quiz-header">
+            <button id="back-home" class="secondary-btn" type="button">Voltar</button>
+            <div class="progress-wrap">
+              <span id="progress-indicator" class="progress-indicator">1/5</span>
+              <div class="progress-bar">
+                <span id="progress-fill"></span>
+              </div>
+            </div>
+          </div>
+
+          <h2 id="quiz-title">Matéria: Linguagens e Códigos</h2>
+
+          <div class="quiz-card">
+            <p id="question-number" class="question-number">Questão 1</p>
+            <h3 id="question-text">Texto da pergunta</h3>
+
+            <div id="answer-list" class="answer-list"></div>
+
+            <div id="explanation" class="explanation hidden"></div>
+
+            <div id="result-panel" class="result-panel hidden">
+              <h3>Resultado final</h3>
+              <p id="result-text">Você acertou 0 de 5.</p>
+              <button id="play-again" class="primary-btn" type="button">
+                Jogar novamente
+              </button>
+            </div>
+
+            <button id="next-question" class="primary-btn hidden" type="button">
+              Próxima questão
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
